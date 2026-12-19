@@ -1,0 +1,21 @@
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
+
+export default defineConfig({
+  // Default to '/' for root deploys; override with VITE_BASE=/Gridmarick/ for GitHub Pages subpath.
+  base: process.env.VITE_BASE || '/',
+  plugins: [react()],
+  // src/core/{logic,data}.js are the tested pure core (UMD); imported as side effects.
+  server: { host: '0.0.0.0', port: 3000, allowedHosts: true },
+  build: {
+    chunkSizeWarningLimit: 250,
+    rollupOptions: {
+      output: {
+        manualChunks(id) {
+          if (id.includes('node_modules/react') || id.includes('node_modules/react-dom') || id.includes('node_modules/scheduler')) return 'react';
+          if (/(^|\/)((data|logic)\.js)$/.test(id)) return 'catalog';
+        }
+      }
+    }
+  }
+});

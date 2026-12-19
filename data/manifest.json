@@ -1,0 +1,2444 @@
+{
+ "format": "gridmarick-catalog-manifest",
+ "version": 1,
+ "honesty": "Parametric model variant for study only — not a product listing; no price, availability, lead time or efficiency is claimed.",
+ "categories": [
+  "Power & Transformers",
+  "Electrical Steel & Magnetics",
+  "Balance of Plant",
+  "Cables & Conductors",
+  "Cooling: Air",
+  "Cooling: Liquid",
+  "Heat Rejection & Water",
+  "Racks & Compute Loads",
+  "Manufacturers & Suppliers",
+  "Standards & Codes",
+  "Policy & Economics",
+  "Grid & Siting",
+  "Critical Materials",
+  "Deployment Archetypes"
+ ],
+ "total": 1047556,
+ "coreArticles": [
+  {
+   "slug": "large-power-transformer",
+   "name": "Large Power Transformer (LPT)",
+   "cat": "Power & Transformers"
+  },
+  {
+   "slug": "medium-power-transformer",
+   "name": "Medium Power Transformer",
+   "cat": "Power & Transformers"
+  },
+  {
+   "slug": "distribution-transformer",
+   "name": "Distribution Transformer",
+   "cat": "Power & Transformers"
+  },
+  {
+   "slug": "dry-type-transformer",
+   "name": "Dry-Type Transformer",
+   "cat": "Power & Transformers"
+  },
+  {
+   "slug": "solid-state-transformer",
+   "name": "Solid-State Transformer (SST)",
+   "cat": "Power & Transformers"
+  },
+  {
+   "slug": "gas-insulated-switchgear",
+   "name": "Gas-Insulated Switchgear (GIS)",
+   "cat": "Power & Transformers"
+  },
+  {
+   "slug": "air-insulated-switchgear",
+   "name": "Air-Insulated Switchgear (AIS)",
+   "cat": "Power & Transformers"
+  },
+  {
+   "slug": "vacuum-circuit-breaker",
+   "name": "Vacuum Circuit Breaker (VCB)",
+   "cat": "Power & Transformers"
+  },
+  {
+   "slug": "busway",
+   "name": "Busway (Busduct)",
+   "cat": "Power & Transformers"
+  },
+  {
+   "slug": "substation-configurations",
+   "name": "Substation Configurations",
+   "cat": "Power & Transformers"
+  },
+  {
+   "slug": "transformer-fleet-aging",
+   "name": "Transformer Fleet Aging",
+   "cat": "Power & Transformers"
+  },
+  {
+   "slug": "transformer-tco",
+   "name": "Transformer Total Cost of Ownership",
+   "cat": "Power & Transformers"
+  },
+  {
+   "slug": "grain-oriented-electrical-steel",
+   "name": "Grain-Oriented Electrical Steel (GOES)",
+   "cat": "Electrical Steel & Magnetics"
+  },
+  {
+   "slug": "non-oriented-electrical-steel",
+   "name": "Non-Oriented Electrical Steel (NOES)",
+   "cat": "Electrical Steel & Magnetics"
+  },
+  {
+   "slug": "amorphous-metal-core",
+   "name": "Amorphous Metal Core",
+   "cat": "Electrical Steel & Magnetics"
+  },
+  {
+   "slug": "transformer-core-lamination",
+   "name": "Transformer Core Lamination",
+   "cat": "Electrical Steel & Magnetics"
+  },
+  {
+   "slug": "ups-double-conversion",
+   "name": "Double-Conversion UPS",
+   "cat": "Balance of Plant"
+  },
+  {
+   "slug": "lithium-ion-bess",
+   "name": "Lithium-Ion Battery Energy Storage",
+   "cat": "Balance of Plant"
+  },
+  {
+   "slug": "vrla-battery",
+   "name": "VRLA Lead-Acid Battery",
+   "cat": "Balance of Plant"
+  },
+  {
+   "slug": "standby-generator",
+   "name": "Standby Generator",
+   "cat": "Balance of Plant"
+  },
+  {
+   "slug": "automatic-transfer-switch",
+   "name": "Automatic Transfer Switch (ATS)",
+   "cat": "Balance of Plant"
+  },
+  {
+   "slug": "rack-pdu",
+   "name": "Rack PDU",
+   "cat": "Balance of Plant"
+  },
+  {
+   "slug": "mv-power-cable",
+   "name": "Medium-Voltage Power Cable",
+   "cat": "Cables & Conductors"
+  },
+  {
+   "slug": "busbar",
+   "name": "Busbar",
+   "cat": "Cables & Conductors"
+  },
+  {
+   "slug": "copper-conductor",
+   "name": "Copper Conductor",
+   "cat": "Cables & Conductors"
+  },
+  {
+   "slug": "crah-unit",
+   "name": "CRAH Unit",
+   "cat": "Cooling: Air"
+  },
+  {
+   "slug": "centrifugal-chiller",
+   "name": "Centrifugal Chiller",
+   "cat": "Cooling: Air"
+  },
+  {
+   "slug": "rear-door-heat-exchanger",
+   "name": "Rear-Door Heat Exchanger",
+   "cat": "Cooling: Air"
+  },
+  {
+   "slug": "airside-economizer",
+   "name": "Airside Economizer",
+   "cat": "Cooling: Air"
+  },
+  {
+   "slug": "cdu",
+   "name": "Coolant Distribution Unit (CDU)",
+   "cat": "Cooling: Liquid"
+  },
+  {
+   "slug": "cold-plate",
+   "name": "Direct-to-Chip Cold Plate",
+   "cat": "Cooling: Liquid"
+  },
+  {
+   "slug": "coolant-manifold",
+   "name": "Coolant Manifold",
+   "cat": "Cooling: Liquid"
+  },
+  {
+   "slug": "quick-disconnect",
+   "name": "Liquid Quick Disconnect (QD)",
+   "cat": "Cooling: Liquid"
+  },
+  {
+   "slug": "immersion-tank",
+   "name": "Immersion Cooling Tank",
+   "cat": "Cooling: Liquid"
+  },
+  {
+   "slug": "dielectric-coolant",
+   "name": "Dielectric Coolant",
+   "cat": "Cooling: Liquid"
+  },
+  {
+   "slug": "cooling-tower",
+   "name": "Cooling Tower",
+   "cat": "Heat Rejection & Water"
+  },
+  {
+   "slug": "dry-cooler",
+   "name": "Dry Cooler",
+   "cat": "Heat Rejection & Water"
+  },
+  {
+   "slug": "water-treatment-train",
+   "name": "Water Treatment Train",
+   "cat": "Heat Rejection & Water"
+  },
+  {
+   "slug": "ai-rack",
+   "name": "AI Rack (Accelerator Platform)",
+   "cat": "Racks & Compute Loads"
+  },
+  {
+   "slug": "rack-density-bands",
+   "name": "Rack Density Bands",
+   "cat": "Racks & Compute Loads"
+  },
+  {
+   "slug": "hyperscale-campus",
+   "name": "Hyperscale Datacenter Campus",
+   "cat": "Deployment Archetypes"
+  },
+  {
+   "slug": "ai-factory",
+   "name": "AI Factory",
+   "cat": "Deployment Archetypes"
+  },
+  {
+   "slug": "colocation-datacenter",
+   "name": "Colocation Datacenter",
+   "cat": "Deployment Archetypes"
+  },
+  {
+   "slug": "edge-datacenter",
+   "name": "Edge Datacenter",
+   "cat": "Deployment Archetypes"
+  },
+  {
+   "slug": "interconnection-queue",
+   "name": "Interconnection Queue",
+   "cat": "Grid & Siting"
+  },
+  {
+   "slug": "pjm-interconnection",
+   "name": "PJM Interconnection",
+   "cat": "Grid & Siting"
+  },
+  {
+   "slug": "ercot-grid",
+   "name": "ERCOT",
+   "cat": "Grid & Siting"
+  },
+  {
+   "slug": "northern-virginia",
+   "name": "Northern Virginia (Loudoun)",
+   "cat": "Grid & Siting"
+  },
+  {
+   "slug": "critical-materials-overview",
+   "name": "Critical Materials Overview",
+   "cat": "Critical Materials"
+  },
+  {
+   "slug": "copper",
+   "name": "Copper",
+   "cat": "Critical Materials"
+  },
+  {
+   "slug": "rare-earth-magnets",
+   "name": "Rare-Earth Magnets",
+   "cat": "Critical Materials"
+  },
+  {
+   "slug": "gallium-germanium",
+   "name": "Gallium & Germanium",
+   "cat": "Critical Materials"
+  },
+  {
+   "slug": "transformer-supplier-landscape",
+   "name": "Transformer Supplier Landscape",
+   "cat": "Manufacturers & Suppliers"
+  },
+  {
+   "slug": "cooling-supplier-landscape",
+   "name": "Cooling Supplier Landscape",
+   "cat": "Manufacturers & Suppliers"
+  },
+  {
+   "slug": "semiconductor-supplier-landscape",
+   "name": "Semiconductor Supplier Landscape",
+   "cat": "Manufacturers & Suppliers"
+  },
+  {
+   "slug": "ieee-c57-series",
+   "name": "IEEE C57 Series (Transformers)",
+   "cat": "Standards & Codes"
+  },
+  {
+   "slug": "iec-60076",
+   "name": "IEC 60076 (Power Transformers)",
+   "cat": "Standards & Codes"
+  },
+  {
+   "slug": "ashrae-thermal-guidelines",
+   "name": "ASHRAE Thermal Guidelines",
+   "cat": "Standards & Codes"
+  },
+  {
+   "slug": "open-compute-project-standards",
+   "name": "Open Compute Project (OCP)",
+   "cat": "Standards & Codes"
+  },
+  {
+   "slug": "nfpa-70-nec",
+   "name": "NFPA 70 (National Electrical Code)",
+   "cat": "Standards & Codes"
+  },
+  {
+   "slug": "policy-instruments",
+   "name": "Datacenter Policy Instruments",
+   "cat": "Policy & Economics"
+  },
+  {
+   "slug": "ferc-order-2023",
+   "name": "FERC Order 2023 (Interconnection Reform)",
+   "cat": "Policy & Economics"
+  },
+  {
+   "slug": "section-232-steel-tariffs",
+   "name": "Section 232 Steel Tariffs",
+   "cat": "Policy & Economics"
+  },
+  {
+   "slug": "advanced-manufacturing-credit",
+   "name": "Advanced Manufacturing Credit (45X)",
+   "cat": "Policy & Economics"
+  },
+  {
+   "slug": "eu-net-zero-industry-act",
+   "name": "EU Net-Zero Industry Act",
+   "cat": "Policy & Economics"
+  },
+  {
+   "slug": "water-withdrawal-permits",
+   "name": "Water Withdrawal & Discharge Permits",
+   "cat": "Policy & Economics"
+  },
+  {
+   "slug": "datacenter-moratoria",
+   "name": "Datacenter Moratoria & Restrictions",
+   "cat": "Policy & Economics"
+  },
+  {
+   "slug": "supply-chain-map",
+   "name": "Datacenter Supply Chain Map",
+   "cat": "Deployment Archetypes"
+  },
+  {
+   "slug": "substitution-analysis",
+   "name": "Substitution Analysis",
+   "cat": "Deployment Archetypes"
+  },
+  {
+   "slug": "site-selection",
+   "name": "Datacenter Site Selection",
+   "cat": "Deployment Archetypes"
+  },
+  {
+   "slug": "equipment-datasheets",
+   "name": "Equipment Datasheet Conventions",
+   "cat": "Standards & Codes"
+  },
+  {
+   "slug": "standards-overview",
+   "name": "Standards Overview (Power & Cooling)",
+   "cat": "Standards & Codes"
+  },
+  {
+   "slug": "grid-interconnection-upgrades",
+   "name": "Grid Interconnection Upgrades",
+   "cat": "Grid & Siting"
+  },
+  {
+   "slug": "grid-services-tariffs",
+   "name": "Grid Services & Tariffs",
+   "cat": "Grid & Siting"
+  }
+ ],
+ "generators": [
+  {
+   "g": 0,
+   "prefix": "tx",
+   "family": "large-power-transformer",
+   "cat": "Power & Transformers",
+   "entries": 5280,
+   "axes": {
+    "kv": {
+     "count": 11,
+     "values": [
+      "13.8",
+      "25",
+      "34.5",
+      "69",
+      "115",
+      "138",
+      "161",
+      "230",
+      "345",
+      "500",
+      "765"
+     ]
+    },
+    "mva": {
+     "count": 10,
+     "values": [
+      "10",
+      "20",
+      "35",
+      "60",
+      "100",
+      "150",
+      "250",
+      "400",
+      "600",
+      "800"
+     ]
+    },
+    "cooling": {
+     "count": 4,
+     "values": [
+      "ONAN",
+      "ONAF",
+      "OFAF",
+      "ODAF"
+     ]
+    },
+    "app": {
+     "count": 3,
+     "values": [
+      "gsu",
+      "sub",
+      "dcyard"
+     ]
+    },
+    "phase": {
+     "count": 2,
+     "values": [
+      "1",
+      "3"
+     ]
+    },
+    "freq": {
+     "count": 2,
+     "values": [
+      "50",
+      "60"
+     ]
+    }
+   }
+  },
+  {
+   "g": 1,
+   "prefix": "goes",
+   "family": "grain-oriented-electrical-steel",
+   "cat": "Electrical Steel & Magnetics",
+   "entries": 1008,
+   "axes": {
+    "thk": {
+     "count": 6,
+     "values": [
+      "0.18",
+      "0.2",
+      "0.23",
+      "0.27",
+      "0.3",
+      "0.35"
+     ]
+    },
+    "loss": {
+     "count": 7,
+     "values": [
+      "0.65",
+      "0.8",
+      "0.95",
+      "1.1",
+      "1.3",
+      "1.5",
+      "1.7"
+     ]
+    },
+    "coat": {
+     "count": 4,
+     "values": [
+      "C3",
+      "C4",
+      "C5",
+      "C6"
+     ]
+    },
+    "origin": {
+     "count": 6,
+     "values": [
+      "japan",
+      "eu",
+      "us",
+      "korea",
+      "china",
+      "india"
+     ]
+    }
+   }
+  },
+  {
+   "g": 2,
+   "prefix": "core",
+   "family": "transformer-core-lamination",
+   "cat": "Electrical Steel & Magnetics",
+   "entries": 216,
+   "axes": {
+    "thk": {
+     "count": 6,
+     "values": [
+      "0.18",
+      "0.23",
+      "0.27",
+      "0.3",
+      "0.35",
+      "0.65"
+     ]
+    },
+    "core": {
+     "count": 3,
+     "values": [
+      "wound",
+      "mitered",
+      "step-lap"
+     ]
+    },
+    "mat": {
+     "count": 3,
+     "values": [
+      "goes",
+      "noes",
+      "amorphous"
+     ]
+    },
+    "band": {
+     "count": 4,
+     "values": [
+      "<1-mva",
+      "1-10-mva",
+      "10-100-mva",
+      "100+-mva"
+     ]
+    }
+   }
+  },
+  {
+   "g": 3,
+   "prefix": "cdu",
+   "family": "cdu",
+   "cat": "Cooling: Liquid",
+   "entries": 367416,
+   "axes": {
+    "kw": {
+     "count": 7,
+     "values": [
+      "300",
+      "500",
+      "750",
+      "1000",
+      "1500",
+      "2000",
+      "2500"
+     ]
+    },
+    "rackkw": {
+     "count": 6,
+     "values": [
+      "30",
+      "60",
+      "100",
+      "132",
+      "150",
+      "250"
+     ]
+    },
+    "red": {
+     "count": 3,
+     "values": [
+      "N",
+      "N+1",
+      "2N"
+     ]
+    },
+    "climate": {
+     "count": 9,
+     "values": [
+      "c0",
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5",
+      "c6",
+      "c7",
+      "c8"
+     ]
+    },
+    "fluid": {
+     "count": 3,
+     "values": [
+      "water",
+      "pg25",
+      "dielectric"
+     ]
+    },
+    "loop": {
+     "count": 3,
+     "values": [
+      "central",
+      "distributed",
+      "in-row"
+     ]
+    },
+    "approach": {
+     "count": 3,
+     "values": [
+      "5K",
+      "8K",
+      "12K"
+     ]
+    },
+    "pump": {
+     "count": 2,
+     "values": [
+      "single",
+      "dual"
+     ]
+    },
+    "filter": {
+     "count": 2,
+     "values": [
+      "standard",
+      "high"
+     ]
+    },
+    "pipe": {
+     "count": 3,
+     "values": [
+      "dn50",
+      "dn80",
+      "dn100"
+     ]
+    }
+   }
+  },
+  {
+   "g": 4,
+   "prefix": "rackcool",
+   "family": "rack-density-bands",
+   "cat": "Racks & Compute Loads",
+   "entries": 46170,
+   "axes": {
+    "rackkw": {
+     "count": 19,
+     "values": [
+      "10",
+      "20",
+      "30",
+      "40",
+      "50",
+      "60",
+      "80",
+      "100",
+      "120",
+      "132",
+      "150",
+      "180",
+      "200",
+      "250",
+      "300",
+      "400",
+      "600",
+      "800",
+      "1000"
+     ]
+    },
+    "sol": {
+     "count": 6,
+     "values": [
+      "air-room",
+      "air-rdhx",
+      "dlc",
+      "immersion-1p",
+      "immersion-2p",
+      "rdhx-liquid"
+     ]
+    },
+    "climate": {
+     "count": 9,
+     "values": [
+      "c0",
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5",
+      "c6",
+      "c7",
+      "c8"
+     ]
+    },
+    "dt": {
+     "count": 3,
+     "values": [
+      "5K",
+      "10K",
+      "15K"
+     ]
+    },
+    "red": {
+     "count": 3,
+     "values": [
+      "N",
+      "N+1",
+      "2N"
+     ]
+    },
+    "pue": {
+     "count": 5,
+     "values": [
+      "1.1",
+      "1.2",
+      "1.3",
+      "1.4",
+      "1.5"
+     ]
+    }
+   }
+  },
+  {
+   "g": 5,
+   "prefix": "deploy",
+   "family": "hyperscale-campus",
+   "cat": "Deployment Archetypes",
+   "entries": 207360,
+   "axes": {
+    "region": {
+     "count": 40,
+     "values": [
+      "ashburn-va",
+      "charlotte-nc",
+      "dallas-tx",
+      "phoenix-az",
+      "atlanta-ga",
+      "columbus-oh",
+      "chicago-il",
+      "santa-clara-ca",
+      "hillsboro-or",
+      "quincy-wa",
+      "council-bluffs-ia",
+      "salt-lake-ut",
+      "frankfurt-de",
+      "amsterdam-nl",
+      "dublin-ie",
+      "london-uk",
+      "paris-fr",
+      "madrid-es",
+      "milan-it",
+      "warsaw-pl",
+      "stockholm-se",
+      "oslo-no",
+      "helsinki-fi",
+      "toronto-ca",
+      "sao-paulo-br",
+      "monterrey-mx",
+      "dubai-ae",
+      "riyadh-sa",
+      "mumbai-in",
+      "hyderabad-in",
+      "chennai-in",
+      "singapore-sg",
+      "jakarta-id",
+      "johor-my",
+      "shanghai-cn",
+      "beijing-cn",
+      "tokyo-jp",
+      "seoul-kr",
+      "sydney-au",
+      "melbourne-au"
+     ]
+    },
+    "mw": {
+     "count": 6,
+     "values": [
+      "50",
+      "100",
+      "200",
+      "300",
+      "500",
+      "1000"
+     ]
+    },
+    "cooling": {
+     "count": 3,
+     "values": [
+      "air",
+      "dlc",
+      "immersion"
+     ]
+    },
+    "queue": {
+     "count": 4,
+     "values": [
+      "queued",
+      "studied",
+      "ia-executed",
+      "energized"
+     ]
+    },
+    "water": {
+     "count": 3,
+     "values": [
+      "low",
+      "medium",
+      "high"
+     ]
+    },
+    "source": {
+     "count": 4,
+     "values": [
+      "grid",
+      "gas",
+      "nuclear-ppa",
+      "solar-storage"
+     ]
+    },
+    "node": {
+     "count": 6,
+     "values": [
+      "n1",
+      "n2",
+      "n3",
+      "n4",
+      "n5",
+      "n6"
+     ]
+    }
+   }
+  },
+  {
+   "g": 6,
+   "prefix": "blueprint",
+   "family": "ai-factory",
+   "cat": "Deployment Archetypes",
+   "entries": 5760,
+   "axes": {
+    "region": {
+     "count": 40,
+     "values": [
+      "ashburn-va",
+      "charlotte-nc",
+      "dallas-tx",
+      "phoenix-az",
+      "atlanta-ga",
+      "columbus-oh",
+      "chicago-il",
+      "santa-clara-ca",
+      "hillsboro-or",
+      "quincy-wa",
+      "council-bluffs-ia",
+      "salt-lake-ut",
+      "frankfurt-de",
+      "amsterdam-nl",
+      "dublin-ie",
+      "london-uk",
+      "paris-fr",
+      "madrid-es",
+      "milan-it",
+      "warsaw-pl",
+      "stockholm-se",
+      "oslo-no",
+      "helsinki-fi",
+      "toronto-ca",
+      "sao-paulo-br",
+      "monterrey-mx",
+      "dubai-ae",
+      "riyadh-sa",
+      "mumbai-in",
+      "hyderabad-in",
+      "chennai-in",
+      "singapore-sg",
+      "jakarta-id",
+      "johor-my",
+      "shanghai-cn",
+      "beijing-cn",
+      "tokyo-jp",
+      "seoul-kr",
+      "sydney-au",
+      "melbourne-au"
+     ]
+    },
+    "scale": {
+     "count": 4,
+     "values": [
+      "edge",
+      "colo",
+      "campus",
+      "gigacampus"
+     ]
+    },
+    "cooling": {
+     "count": 3,
+     "values": [
+      "air",
+      "dlc",
+      "immersion"
+     ]
+    },
+    "source": {
+     "count": 4,
+     "values": [
+      "grid",
+      "gas",
+      "nuclear-ppa",
+      "solar-storage"
+     ]
+    },
+    "grid": {
+     "count": 3,
+     "values": [
+      "ample",
+      "constrained",
+      "queue"
+     ]
+    }
+   }
+  },
+  {
+   "g": 7,
+   "prefix": "policy",
+   "family": "policy-instruments",
+   "cat": "Policy & Economics",
+   "entries": 97920,
+   "axes": {
+    "jur": {
+     "count": 34,
+     "values": [
+      "us-federal",
+      "us-va",
+      "us-tx",
+      "us-ca",
+      "us-or",
+      "us-wa",
+      "us-az",
+      "us-ga",
+      "us-oh",
+      "us-ia",
+      "us-ny",
+      "us-il",
+      "us-nc",
+      "us-nj",
+      "us-ma",
+      "us-pa",
+      "eu",
+      "de",
+      "fr",
+      "nl",
+      "ie",
+      "pl",
+      "se",
+      "es",
+      "it",
+      "uk",
+      "jp",
+      "kr",
+      "cn",
+      "in",
+      "sg",
+      "au",
+      "ca",
+      "br"
+     ]
+    },
+    "inst": {
+     "count": 16,
+     "values": [
+      "interconnection-queue",
+      "tariff-incentive",
+      "tax-credit",
+      "manufacturing-subsidy",
+      "steel-tariff",
+      "water-permit",
+      "efficiency-standard",
+      "pue-disclosure",
+      "land-use-permit",
+      "grid-study-requirement",
+      "critical-minerals-export-control",
+      "procurement-requirement",
+      "emissions-standard",
+      "noise-ordinance",
+      "substation-cost-allocation",
+      "datacenter-moratorium"
+     ]
+    },
+    "year": {
+     "count": 12,
+     "values": [
+      "2016",
+      "2017",
+      "2018",
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026",
+      "2027"
+     ]
+    },
+    "actor": {
+     "count": 3,
+     "values": [
+      "developer",
+      "utility",
+      "community"
+     ]
+    },
+    "stage": {
+     "count": 5,
+     "values": [
+      "proposed",
+      "enacted",
+      "implemented",
+      "contested",
+      "sunset"
+     ]
+    }
+   }
+  },
+  {
+   "g": 8,
+   "prefix": "supplier",
+   "family": "transformer-supplier-landscape",
+   "cat": "Manufacturers & Suppliers",
+   "entries": 102400,
+   "axes": {
+    "who": {
+     "count": 40,
+     "values": [
+      "abb",
+      "siemens-energy",
+      "hitachi-energy",
+      "ge-vernova",
+      "hyundai-electric",
+      "mitsubishi-electric",
+      "toshiba",
+      "prolec",
+      "virginia-transformer",
+      "delta-star",
+      "tbea",
+      "eaton",
+      "schneider-electric",
+      "hubbell",
+      "s-and-c-electric",
+      "powell-industries",
+      "legrand",
+      "vertiv",
+      "nvent",
+      "boyd",
+      "coolit",
+      "motivair",
+      "danfoss",
+      "munters",
+      "spx-cooling",
+      "johnson-controls",
+      "trane",
+      "carrier",
+      "stulz",
+      "rittal",
+      "delta-electronics",
+      "nvidia",
+      "amd",
+      "broadcom",
+      "marvell",
+      "intel",
+      "micron",
+      "sk-hynix",
+      "samsung-electronics",
+      "tsmc"
+     ]
+    },
+    "region": {
+     "count": 8,
+     "values": [
+      "japan",
+      "south-korea",
+      "china",
+      "india",
+      "usa",
+      "mexico",
+      "eu",
+      "gulf"
+     ]
+    },
+    "cls": {
+     "count": 8,
+     "values": [
+      "transformers",
+      "switchgear",
+      "cooling-liquid",
+      "cooling-air",
+      "cables",
+      "batteries-ups",
+      "electrical-steel",
+      "racks-pdu"
+     ]
+    },
+    "tier": {
+     "count": 5,
+     "values": [
+      "t1",
+      "t2",
+      "t3",
+      "t4",
+      "t5"
+     ]
+    },
+    "subtier": {
+     "count": 8,
+     "values": [
+      "s1",
+      "s2",
+      "s3",
+      "s4",
+      "s5",
+      "s6",
+      "s7",
+      "s8"
+     ]
+    }
+   }
+  },
+  {
+   "g": 9,
+   "prefix": "bom",
+   "family": "supply-chain-map",
+   "cat": "Deployment Archetypes",
+   "entries": 5760,
+   "axes": {
+    "prod": {
+     "count": 60,
+     "values": [
+      "ai-rack",
+      "hpc-rack",
+      "storage-rack",
+      "lpt-500",
+      "lpt-100",
+      "dist-tx",
+      "dry-tx",
+      "gis-bay",
+      "ais-yard",
+      "mv-switchgear",
+      "ups-1mw",
+      "bess-10mwh",
+      "genset-2mw",
+      "cdu-1mw",
+      "cdu-2mw",
+      "cold-plate-gpu",
+      "manifold-row",
+      "qd-pair",
+      "immersion-tank",
+      "dry-cooler-2mw",
+      "cooling-tower-cell",
+      "chiller-2mw",
+      "crah-500kw",
+      "rdhx-rack",
+      "pdu-3ph",
+      "busway-run",
+      "mv-cable-run",
+      "substation-230",
+      "substation-345",
+      "goes-coil",
+      "amorphous-core",
+      "hvdc-terminal",
+      "sst-module",
+      "gpu-server",
+      "cpu-server",
+      "hbm-stack",
+      "cowos-line",
+      "optic-800g",
+      "nic-400g",
+      "psu-shelf",
+      "bbu-shelf",
+      "solar-pp",
+      "wind-pp",
+      "gas-ct",
+      "smr",
+      "grid-tie",
+      "interconnect-line",
+      "water-train",
+      "water-tank",
+      "fire-suppression",
+      "leak-detection",
+      "dcim-software",
+      "bms",
+      "fiber-backbone",
+      "landing-station",
+      "edge-cabinet",
+      "colo-cage",
+      "campus-shell",
+      "battery-recycling",
+      "recycling-line"
+     ]
+    },
+    "comp": {
+     "count": 6,
+     "values": [
+      "core-steel",
+      "copper-winding",
+      "coolant-loop",
+      "power-module",
+      "controls",
+      "enclosure"
+     ]
+    },
+    "opt": {
+     "count": 4,
+     "values": [
+      "oem-integrated",
+      "tier-1",
+      "single-source",
+      "regional"
+     ]
+    },
+    "tier": {
+     "count": 4,
+     "values": [
+      "t1",
+      "t2",
+      "t3",
+      "t4"
+     ]
+    }
+   }
+  },
+  {
+   "g": 10,
+   "prefix": "queue",
+   "family": "interconnection-queue",
+   "cat": "Grid & Siting",
+   "entries": 4860,
+   "axes": {
+    "iso": {
+     "count": 9,
+     "values": [
+      "pjm",
+      "ercot",
+      "miso",
+      "caiso",
+      "spp",
+      "nyiso",
+      "iso-ne",
+      "wecc",
+      "serc"
+     ]
+    },
+    "mw": {
+     "count": 6,
+     "values": [
+      "10",
+      "50",
+      "100",
+      "300",
+      "500",
+      "1000"
+     ]
+    },
+    "tech": {
+     "count": 6,
+     "values": [
+      "gas",
+      "solar",
+      "wind",
+      "storage",
+      "nuclear",
+      "datacenter-load"
+     ]
+    },
+    "stage": {
+     "count": 3,
+     "values": [
+      "active",
+      "ia",
+      "withdrawn"
+     ]
+    },
+    "year": {
+     "count": 5,
+     "values": [
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ]
+    }
+   }
+  },
+  {
+   "g": 11,
+   "prefix": "mat",
+   "family": "critical-materials-overview",
+   "cat": "Critical Materials",
+   "entries": 720,
+   "axes": {
+    "mat": {
+     "count": 12,
+     "values": [
+      "copper",
+      "aluminum",
+      "electrical-steel",
+      "amorphous-alloy",
+      "rare-earth-nd",
+      "gallium",
+      "germanium",
+      "lithium",
+      "nickel",
+      "silver",
+      "polysilicon",
+      "cobalt"
+     ]
+    },
+    "scen": {
+     "count": 6,
+     "values": [
+      "base",
+      "high",
+      "low",
+      "shock",
+      "supply-crunch",
+      "efficiency"
+     ]
+    },
+    "year": {
+     "count": 10,
+     "values": [
+      "2025",
+      "2026",
+      "2027",
+      "2028",
+      "2029",
+      "2030",
+      "2031",
+      "2032",
+      "2033",
+      "2034"
+     ]
+    }
+   }
+  },
+  {
+   "g": 12,
+   "prefix": "coolant",
+   "family": "dielectric-coolant",
+   "cat": "Cooling: Liquid",
+   "entries": 270,
+   "axes": {
+    "fluid": {
+     "count": 15,
+     "values": [
+      "water",
+      "pg25",
+      "pg50",
+      "eg25",
+      "hfe",
+      "fc-40",
+      "pao",
+      "mineral-oil",
+      "ester",
+      "silicone",
+      "r134a",
+      "r1234ze",
+      "r513a",
+      "ammonia",
+      "co2"
+     ]
+    },
+    "metal": {
+     "count": 6,
+     "values": [
+      "copper",
+      "aluminum",
+      "stainless-304",
+      "brass",
+      "carbon-steel",
+      "nickel"
+     ]
+    },
+    "temp": {
+     "count": 3,
+     "values": [
+      "cold",
+      "warm",
+      "hot"
+     ]
+    }
+   }
+  },
+  {
+   "g": 13,
+   "prefix": "reject",
+   "family": "dry-cooler",
+   "cat": "Heat Rejection & Water",
+   "entries": 486,
+   "axes": {
+    "kw": {
+     "count": 6,
+     "values": [
+      "100",
+      "250",
+      "500",
+      "1000",
+      "2000",
+      "5000"
+     ]
+    },
+    "climate": {
+     "count": 9,
+     "values": [
+      "c0",
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5",
+      "c6",
+      "c7",
+      "c8"
+     ]
+    },
+    "fan": {
+     "count": 3,
+     "values": [
+      "ec-axial",
+      "ac-axial",
+      "centrifugal"
+     ]
+    },
+    "mode": {
+     "count": 3,
+     "values": [
+      "dry",
+      "adiabatic",
+      "evaporative"
+     ]
+    }
+   }
+  },
+  {
+   "g": 14,
+   "prefix": "ups",
+   "family": "ups-double-conversion",
+   "cat": "Balance of Plant",
+   "entries": 1800,
+   "axes": {
+    "topo": {
+     "count": 5,
+     "values": [
+      "sts",
+      "ups-double-conversion",
+      "ups-line-interactive",
+      "flywheel",
+      "bess"
+     ]
+    },
+    "kw": {
+     "count": 6,
+     "values": [
+      "100",
+      "250",
+      "500",
+      "1000",
+      "2000",
+      "4000"
+     ]
+    },
+    "chem": {
+     "count": 5,
+     "values": [
+      "vrla",
+      "lfp",
+      "nmc",
+      "flywheel",
+      "supercap"
+     ]
+    },
+    "min": {
+     "count": 4,
+     "values": [
+      "5",
+      "10",
+      "15",
+      "30"
+     ]
+    },
+    "mod": {
+     "count": 3,
+     "values": [
+      "monolithic",
+      "modular",
+      "rack"
+     ]
+    }
+   }
+  },
+  {
+   "g": 15,
+   "prefix": "cable",
+   "family": "mv-power-cable",
+   "cat": "Cables & Conductors",
+   "entries": 1008,
+   "axes": {
+    "cond": {
+     "count": 2,
+     "values": [
+      "copper",
+      "aluminum"
+     ]
+    },
+    "size": {
+     "count": 14,
+     "values": [
+      "1",
+      "2",
+      "4",
+      "6",
+      "10",
+      "16",
+      "25",
+      "35",
+      "50",
+      "70",
+      "95",
+      "120",
+      "150",
+      "240"
+     ]
+    },
+    "ins": {
+     "count": 3,
+     "values": [
+      "xlpe",
+      "epr",
+      "pvc"
+     ]
+    },
+    "install": {
+     "count": 4,
+     "values": [
+      "tray",
+      "conduit",
+      "buried",
+      "busway"
+     ]
+    },
+    "shield": {
+     "count": 3,
+     "values": [
+      "unshielded",
+      "shielded",
+      "armored"
+     ]
+    }
+   }
+  },
+  {
+   "g": 16,
+   "prefix": "sheet",
+   "family": "equipment-datasheets",
+   "cat": "Standards & Codes",
+   "entries": 36000,
+   "axes": {
+    "eq": {
+     "count": 15,
+     "values": [
+      "lpt",
+      "mpt",
+      "distribution-tx",
+      "dry-tx",
+      "gis",
+      "ais",
+      "vcb",
+      "busway",
+      "ups",
+      "crah",
+      "chiller",
+      "cdu",
+      "cold-plate",
+      "dry-cooler",
+      "pdu"
+     ]
+    },
+    "spec": {
+     "count": 8,
+     "values": [
+      "rating",
+      "losses",
+      "impedance",
+      "temperature-rise",
+      "protection",
+      "efficiency",
+      "noise",
+      "cooling"
+     ]
+    },
+    "ed": {
+     "count": 3,
+     "values": [
+      "2020",
+      "2023",
+      "2026"
+     ]
+    },
+    "region": {
+     "count": 5,
+     "values": [
+      "us",
+      "eu",
+      "asia",
+      "india",
+      "gulf"
+     ]
+    },
+    "enclosure": {
+     "count": 4,
+     "values": [
+      "open",
+      "nema1",
+      "nema12",
+      "ip54"
+     ]
+    },
+    "testregime": {
+     "count": 5,
+     "values": [
+      "routine",
+      "type",
+      "special",
+      "design",
+      "field"
+     ]
+    }
+   }
+  },
+  {
+   "g": 17,
+   "prefix": "clause",
+   "family": "standards-overview",
+   "cat": "Standards & Codes",
+   "entries": 1800,
+   "axes": {
+    "std": {
+     "count": 20,
+     "values": [
+      "ieee-c57-12",
+      "ieee-c57-90",
+      "ieee-c57-91",
+      "ieee-519",
+      "iec-60076-1",
+      "iec-60076-7",
+      "iec-60076-10",
+      "iec-60909",
+      "iec-61439",
+      "iec-62040",
+      "ul-1561",
+      "ul-9540",
+      "nfpa-70-450",
+      "nfpa-70-700",
+      "nfpa-70-706",
+      "ashrae-guideline-1",
+      "ocp-liquid",
+      "ocp-immersion",
+      "iso-3746",
+      "ieee-1547"
+     ]
+    },
+    "area": {
+     "count": 10,
+     "values": [
+      "rating",
+      "losses",
+      "impedance",
+      "thermal",
+      "dielectric",
+      "protection",
+      "safety",
+      "cooling",
+      "efficiency",
+      "interconnection"
+     ]
+    },
+    "ed": {
+     "count": 3,
+     "values": [
+      "legacy",
+      "current",
+      "draft"
+     ]
+    },
+    "scope": {
+     "count": 3,
+     "values": [
+      "product",
+      "test",
+      "install"
+     ]
+    }
+   }
+  },
+  {
+   "g": 18,
+   "prefix": "substn",
+   "family": "substation-configurations",
+   "cat": "Power & Transformers",
+   "entries": 960,
+   "axes": {
+    "kv": {
+     "count": 8,
+     "values": [
+      "69",
+      "115",
+      "138",
+      "161",
+      "230",
+      "345",
+      "500",
+      "765"
+     ]
+    },
+    "mva": {
+     "count": 6,
+     "values": [
+      "50",
+      "100",
+      "200",
+      "400",
+      "600",
+      "800"
+     ]
+    },
+    "bay": {
+     "count": 5,
+     "values": [
+      "single-bus",
+      "main-transfer",
+      "ring",
+      "breaker-half",
+      "double-bus"
+     ]
+    },
+    "red": {
+     "count": 2,
+     "values": [
+      "n-1",
+      "n-2"
+     ]
+    },
+    "yard": {
+     "count": 2,
+     "values": [
+      "indoor",
+      "outdoor"
+     ]
+    }
+   }
+  },
+  {
+   "g": 19,
+   "prefix": "water",
+   "family": "water-treatment-train",
+   "cat": "Heat Rejection & Water",
+   "entries": 1800,
+   "axes": {
+    "src": {
+     "count": 5,
+     "values": [
+      "municipal",
+      "reclaimed",
+      "groundwater",
+      "surface",
+      "seawater"
+     ]
+    },
+    "treat": {
+     "count": 6,
+     "values": [
+      "filtration",
+      "softening",
+      "ro",
+      "softening-ro",
+      "biocide",
+      "ro-biocide"
+     ]
+    },
+    "mode": {
+     "count": 4,
+     "values": [
+      "tower",
+      "adiabatic",
+      "dry-hybrid",
+      "immersion-hx"
+     ]
+    },
+    "cycles": {
+     "count": 5,
+     "values": [
+      "3",
+      "4",
+      "5",
+      "6",
+      "8"
+     ]
+    },
+    "discharge": {
+     "count": 3,
+     "values": [
+      "sewer",
+      "reuse",
+      "zero-liquid"
+     ]
+    }
+   }
+  },
+  {
+   "g": 20,
+   "prefix": "upgrade",
+   "family": "grid-interconnection-upgrades",
+   "cat": "Grid & Siting",
+   "entries": 4860,
+   "axes": {
+    "iso": {
+     "count": 9,
+     "values": [
+      "pjm",
+      "ercot",
+      "miso",
+      "caiso",
+      "spp",
+      "nyiso",
+      "iso-ne",
+      "wecc",
+      "serc"
+     ]
+    },
+    "type": {
+     "count": 6,
+     "values": [
+      "new-substation",
+      "reconductor",
+      "transformer-replace",
+      "series-capacitor",
+      "line-upgrade",
+      "protection"
+     ]
+    },
+    "mw": {
+     "count": 6,
+     "values": [
+      "50",
+      "100",
+      "200",
+      "500",
+      "1000",
+      "2000"
+     ]
+    },
+    "year": {
+     "count": 5,
+     "values": [
+      "2024",
+      "2025",
+      "2026",
+      "2027",
+      "2028"
+     ]
+    },
+    "driver": {
+     "count": 3,
+     "values": [
+      "load",
+      "generation",
+      "reliability"
+     ]
+    }
+   }
+  },
+  {
+   "g": 21,
+   "prefix": "subst",
+   "family": "substitution-analysis",
+   "cat": "Deployment Archetypes",
+   "entries": 5760,
+   "axes": {
+    "comp": {
+     "count": 12,
+     "values": [
+      "cooling",
+      "transformer",
+      "core-material",
+      "conductor",
+      "ups",
+      "backup",
+      "heat-rejection",
+      "rack-density",
+      "cdu-loop",
+      "pump",
+      "qd",
+      "fluid"
+     ]
+    },
+    "alt": {
+     "count": 6,
+     "values": [
+      "opt-a",
+      "opt-b",
+      "opt-c",
+      "opt-d",
+      "opt-e",
+      "opt-f"
+     ]
+    },
+    "scen": {
+     "count": 4,
+     "values": [
+      "balanced",
+      "capex-first",
+      "efficiency-first",
+      "water-first"
+     ]
+    },
+    "profile": {
+     "count": 5,
+     "values": [
+      "p1",
+      "p2",
+      "p3",
+      "p4",
+      "p5"
+     ]
+    },
+    "weights": {
+     "count": 4,
+     "values": [
+      "w1",
+      "w2",
+      "w3",
+      "w4"
+     ]
+    }
+   }
+  },
+  {
+   "g": 22,
+   "prefix": "sitescore",
+   "family": "site-selection",
+   "cat": "Deployment Archetypes",
+   "entries": 97200,
+   "axes": {
+    "region": {
+     "count": 40,
+     "values": [
+      "ashburn-va",
+      "charlotte-nc",
+      "dallas-tx",
+      "phoenix-az",
+      "atlanta-ga",
+      "columbus-oh",
+      "chicago-il",
+      "santa-clara-ca",
+      "hillsboro-or",
+      "quincy-wa",
+      "council-bluffs-ia",
+      "salt-lake-ut",
+      "frankfurt-de",
+      "amsterdam-nl",
+      "dublin-ie",
+      "london-uk",
+      "paris-fr",
+      "madrid-es",
+      "milan-it",
+      "warsaw-pl",
+      "stockholm-se",
+      "oslo-no",
+      "helsinki-fi",
+      "toronto-ca",
+      "sao-paulo-br",
+      "monterrey-mx",
+      "dubai-ae",
+      "riyadh-sa",
+      "mumbai-in",
+      "hyderabad-in",
+      "chennai-in",
+      "singapore-sg",
+      "jakarta-id",
+      "johor-my",
+      "shanghai-cn",
+      "beijing-cn",
+      "tokyo-jp",
+      "seoul-kr",
+      "sydney-au",
+      "melbourne-au"
+     ]
+    },
+    "mw": {
+     "count": 6,
+     "values": [
+      "50",
+      "100",
+      "200",
+      "300",
+      "500",
+      "1000"
+     ]
+    },
+    "cooling": {
+     "count": 3,
+     "values": [
+      "air",
+      "dlc",
+      "immersion"
+     ]
+    },
+    "profile": {
+     "count": 5,
+     "values": [
+      "balanced",
+      "power-first",
+      "water-first",
+      "policy-first",
+      "cost-first"
+     ]
+    },
+    "watermode": {
+     "count": 3,
+     "values": [
+      "air",
+      "evap",
+      "dry"
+     ]
+    },
+    "policymode": {
+     "count": 3,
+     "values": [
+      "open",
+      "restricted",
+      "incentive"
+     ]
+    },
+    "gridmode": {
+     "count": 3,
+     "values": [
+      "ample",
+      "tight",
+      "queue"
+     ]
+    }
+   }
+  },
+  {
+   "g": 23,
+   "prefix": "tco",
+   "family": "transformer-tco",
+   "cat": "Power & Transformers",
+   "entries": 43200,
+   "axes": {
+    "mva": {
+     "count": 10,
+     "values": [
+      "10",
+      "20",
+      "35",
+      "60",
+      "100",
+      "150",
+      "250",
+      "400",
+      "600",
+      "800"
+     ]
+    },
+    "lf": {
+     "count": 8,
+     "values": [
+      "0.2",
+      "0.3",
+      "0.4",
+      "0.5",
+      "0.6",
+      "0.7",
+      "0.8",
+      "0.9"
+     ]
+    },
+    "price": {
+     "count": 6,
+     "values": [
+      "30",
+      "40",
+      "50",
+      "60",
+      "80",
+      "100"
+     ]
+    },
+    "grade": {
+     "count": 5,
+     "values": [
+      "a",
+      "b",
+      "c",
+      "d",
+      "e"
+     ]
+    },
+    "years": {
+     "count": 3,
+     "values": [
+      "10",
+      "20",
+      "30"
+     ]
+    },
+    "disc": {
+     "count": 2,
+     "values": [
+      "low",
+      "high"
+     ]
+    },
+    "escalation": {
+     "count": 3,
+     "values": [
+      "flat",
+      "mid",
+      "high"
+     ]
+    }
+   }
+  },
+  {
+   "g": 24,
+   "prefix": "fleet",
+   "family": "transformer-fleet-aging",
+   "cat": "Power & Transformers",
+   "entries": 1600,
+   "axes": {
+    "age": {
+     "count": 8,
+     "values": [
+      "10",
+      "20",
+      "30",
+      "40",
+      "50",
+      "60",
+      "70",
+      "80"
+     ]
+    },
+    "mva": {
+     "count": 10,
+     "values": [
+      "10",
+      "20",
+      "35",
+      "60",
+      "100",
+      "150",
+      "250",
+      "400",
+      "600",
+      "800"
+     ]
+    },
+    "duty": {
+     "count": 4,
+     "values": [
+      "light",
+      "normal",
+      "heavy",
+      "overload"
+     ]
+    },
+    "region": {
+     "count": 5,
+     "values": [
+      "us",
+      "eu",
+      "asia",
+      "india",
+      "latam"
+     ]
+    }
+   }
+  },
+  {
+   "g": 25,
+   "prefix": "plate",
+   "family": "cold-plate",
+   "cat": "Cooling: Liquid",
+   "entries": 1440,
+   "axes": {
+    "channel": {
+     "count": 5,
+     "values": [
+      "microchannel",
+      "pin-fin",
+      "skived",
+      "mesh",
+      "jet"
+     ]
+    },
+    "flow": {
+     "count": 6,
+     "values": [
+      "0.5",
+      "1",
+      "1.5",
+      "2",
+      "3",
+      "4"
+     ]
+    },
+    "fluid": {
+     "count": 4,
+     "values": [
+      "water",
+      "pg25",
+      "dielectric",
+      "two-phase"
+     ]
+    },
+    "body": {
+     "count": 3,
+     "values": [
+      "copper",
+      "aluminum",
+      "nickel-plated"
+     ]
+    },
+    "fins": {
+     "count": 4,
+     "values": [
+      "low",
+      "medium",
+      "high",
+      "ultra"
+     ]
+    }
+   }
+  },
+  {
+   "g": 26,
+   "prefix": "pdu",
+   "family": "rack-pdu",
+   "cat": "Balance of Plant",
+   "entries": 1080,
+   "axes": {
+    "type": {
+     "count": 4,
+     "values": [
+      "basic",
+      "metered",
+      "switched",
+      "outlet-metered"
+     ]
+    },
+    "rackkw": {
+     "count": 10,
+     "values": [
+      "10",
+      "20",
+      "30",
+      "40",
+      "60",
+      "80",
+      "100",
+      "132",
+      "150",
+      "200"
+     ]
+    },
+    "red": {
+     "count": 3,
+     "values": [
+      "single",
+      "a-b",
+      "2n"
+     ]
+    },
+    "plug": {
+     "count": 3,
+     "values": [
+      "c13-c19",
+      "c19",
+      "dc-400v"
+     ]
+    },
+    "mon": {
+     "count": 3,
+     "values": [
+      "none",
+      "basic",
+      "outlet"
+     ]
+    }
+   }
+  },
+  {
+   "g": 27,
+   "prefix": "tariff",
+   "family": "grid-services-tariffs",
+   "cat": "Grid & Siting",
+   "entries": 1728,
+   "axes": {
+    "iso": {
+     "count": 9,
+     "values": [
+      "pjm",
+      "ercot",
+      "miso",
+      "caiso",
+      "spp",
+      "nyiso",
+      "iso-ne",
+      "wecc",
+      "serc"
+     ]
+    },
+    "svc": {
+     "count": 8,
+     "values": [
+      "energy",
+      "capacity",
+      "demand",
+      "transmission",
+      "ancillary",
+      "reactive",
+      "reserve",
+      "black-start"
+     ]
+    },
+    "year": {
+     "count": 8,
+     "values": [
+      "2019",
+      "2020",
+      "2021",
+      "2022",
+      "2023",
+      "2024",
+      "2025",
+      "2026"
+     ]
+    },
+    "tou": {
+     "count": 3,
+     "values": [
+      "flat",
+      "peak",
+      "super-peak"
+     ]
+    }
+   }
+  },
+  {
+   "g": 28,
+   "prefix": "tower",
+   "family": "cooling-tower",
+   "cat": "Heat Rejection & Water",
+   "entries": 1620,
+   "axes": {
+    "kw": {
+     "count": 5,
+     "values": [
+      "250",
+      "500",
+      "1000",
+      "2000",
+      "5000"
+     ]
+    },
+    "climate": {
+     "count": 9,
+     "values": [
+      "c0",
+      "c1",
+      "c2",
+      "c3",
+      "c4",
+      "c5",
+      "c6",
+      "c7",
+      "c8"
+     ]
+    },
+    "fan": {
+     "count": 3,
+     "values": [
+      "axial",
+      "centrifugal",
+      "ec"
+     ]
+    },
+    "fill": {
+     "count": 4,
+     "values": [
+      "film",
+      "splash",
+      "hybrid",
+      "closed-circuit"
+     ]
+    },
+    "drift": {
+     "count": 3,
+     "values": [
+      "std",
+      "high-eff",
+      "plume-abated"
+     ]
+    }
+   }
+  }
+ ]
+}
